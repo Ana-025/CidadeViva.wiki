@@ -8,12 +8,12 @@ Uma plataforma digital intuitiva e participativa para promover o turismo urbano 
 
 **Objetivos Específicos**
 
-Desenvolver um aplicativo mobile/web com interface responsiva e simples de usar;
+- Desenvolver um aplicativo mobile/web com interface responsiva e simples de usar;
 
-Fornecer informações detalhadas dos pontos de interesse;
+- Fornecer informações detalhadas dos pontos de interesse;
 
-Permitir interação ativa dos usuários (avaliações, comentários, cadastros de novos locais);
+- Permitir interação ativa dos usuários (avaliações, comentários, cadastros de novos locais);
 
-Integrar mapas e rotas para navegação direta;
+- Integrar mapas e rotas para navegação direta;
 
 Estimular o engajamento da comunidade na atualização de conteúdo local.
