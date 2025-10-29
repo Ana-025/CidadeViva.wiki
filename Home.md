@@ -8,7 +8,6 @@ CidadeViva é um aplicativo de turismo inteligente que conecta moradores e visit
 
 O objetivo é oferecer uma experiência completa de descoberta, navegação e interação, unindo conteúdo colaborativo, avaliações de usuários e informações geográficas em tempo real.
 
-A proposta do app é oferecer uma experiência completa de descoberta, navegação e interação local, unindo conteúdo em tempo real, avaliações comunitárias e visualização geográfica interativa.
 
 
 
