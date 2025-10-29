@@ -11,7 +11,7 @@ Conexão com internet (para mapas e atualizações em tempo real)
 🔹 Instalação
 
 Baixe o APK mais recente no repositório do projeto:
-👉 [GitHub Releases – CidadeViva](https://github.com/seuusuario/CidadeViva/releases)
+👉 [GitHub Releases – CidadeViva](https://github.com/Ana-025/CidadeViva/wiki)
 
 Instale no seu dispositivo móvel.
 
