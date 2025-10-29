@@ -1,6 +1,6 @@
 🎯Objetivo Geral
 
-**O que buscamos alcançar com a solução?**
+**O que buscamos alcançar?**
 
 Desenvolver um aplicativo que centralize informações sobre pontos de interesse de uma cidade, oferecendo recomendações personalizadas, ranqueamento comunitário e integração de notícias e serviços locais, visando enriquecer a experiência dos visitantes e facilitar a vida dos moradores.
 
