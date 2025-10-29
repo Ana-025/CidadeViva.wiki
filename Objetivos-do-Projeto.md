@@ -16,4 +16,4 @@ Uma plataforma digital intuitiva e participativa para promover o turismo urbano 
 
 - Integrar mapas e rotas para navegação direta;
 
-Estimular o engajamento da comunidade na atualização de conteúdo local.
+- Estimular o engajamento da comunidade na atualização de conteúdo local.
