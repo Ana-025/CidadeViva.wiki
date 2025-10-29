@@ -10,7 +10,7 @@ Uma plataforma digital intuitiva e participativa para promover o turismo urbano 
 
 - Desenvolver um aplicativo mobile/web com interface responsiva e simples de usar;
 
-- Fornecer informações detalhadas dos pontos de interesse;
+- Fornecer informações mais detalhadas dos pontos de interesse;
 
 - Permitir interação ativa dos usuários (avaliações, comentários, cadastros de novos locais);
 
