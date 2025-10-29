@@ -1,4 +1,5 @@
 💾 Instalação e Disponibilidade
+
 🔹 Requisitos
 
 Android 9.0 ou superior
