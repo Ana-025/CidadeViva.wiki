@@ -10,4 +10,4 @@ O grande diferencial do CidadeViva é unir informação turística, engajamento 
 
 ⭐ Sistema de reputação: locais ranqueados pela comunidade.
 
-⚡ Integração fluida: mapas, rotas, avaliações e favoritos num único ambiente.
+⚡ Integração fluida: mapas, rotas, avaliações e favoritos em um único ambiente.
