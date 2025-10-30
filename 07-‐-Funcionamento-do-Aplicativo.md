@@ -4,7 +4,7 @@ O aplicativo segue uma arquitetura modular, com foco em experiência de usuário
 
 🔄 Fluxo principal
 
-Usuário acessa a Tela Inicial (Home) e visualiza destaques e pontos próximos.
+Usuário primeiro acessa a Tela Inicial (Home) e visualiza destaques e pontos próximos.
 
 Pode navegar pelo Mapa Interativo ou explorar as Categorias (Restaurantes, Trilhas, Hotéis etc.).
 
