@@ -10,10 +10,10 @@ Além disso, muitos apps não oferecem uma visão integrada da cidade (serviços
 
 Aplicativos existentes são, muitas vezes:
 
-- com limites de avaliações genéricas (sem contexto local);
+- com limites de avaliações genéricas (sem contexto local)
 
-- pouco interativos com o ambiente urbano;
+- pouco interativos com o ambiente urbano
 
-- focados apenas em grandes cidades turísticas;
+- focados apenas em grandes cidades turísticas
 
 Ou precisam de um sistema de engajamento comunitário para manter o conteúdo vivo e relevante.
