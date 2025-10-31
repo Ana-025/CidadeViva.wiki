@@ -44,6 +44,8 @@ Aplicativos existentes são, muitas vezes:
 - focados apenas em grandes cidades turísticas
 
 Ou precisam de um sistema de engajamento comunitário para manter o conteúdo vivo e relevante.
+<br><br>
+[🔝 Voltar ao topo](#indice)
 
 <br><br>
 
@@ -61,6 +63,8 @@ O CidadeViva propõe um ecossistema colaborativo de turismo local, no qual:
 
 Dessa forma, o app atua como um guia vivo e participativo da cidade, sempre atualizado pelos próprios usuários.
 <br><br>
+[🔝 Voltar ao topo](#indice)
+<br><br>
 
 # Tecnologias utilizadas
 
@@ -75,6 +79,8 @@ Dessa forma, o app atua como um guia vivo e participativo da cidade, sempre atua
 - Autenticação: Firebase Authentication
 
 - Controle de Versão: GitHub
+<br><br>
+[🔝 Voltar ao topo](#indice)
 <br><br>
 
 # Funcionamento do Aplicativo
@@ -93,6 +99,9 @@ O usuário pode avaliar, favoritar ou adicionar novos locais.
 
 A seção de Notícias mantém o visitante atualizado sobre eventos e novidades locais.
 <br><br>
+[🔝 Voltar ao topo](#indice)
+<br><br>
+
 # Diferenciais do Projeto
 
 O grande diferencial do CidadeViva é unir informação turística, engajamento social e dados em tempo real em uma experiência integrada.
@@ -107,6 +116,10 @@ O grande diferencial do CidadeViva é unir informação turística, engajamento 
 
 ⚡ Integração fluida: mapas, rotas, avaliações e favoritos em um único ambiente.
 <br><br>
+[🔝 Voltar ao topo](#indice)
+
+<br><br>
+
 # Instalação e Disponibilidade
 
 🔹 Requisitos
@@ -131,6 +144,9 @@ Comece a explorar sua cidade!
 🔹 Em breve
 
 Disponível também na Google Play Store e Apple App Store (versão beta em aprovação).
+<br><br>
+[🔝 Voltar ao topo](#indice)
+
 <br> <br>
 
 # Créditos e Contato
@@ -144,4 +160,5 @@ Orientador: Luiz Rodrigo Jardim Da Silva
 Repositório Oficial: https://github.com/Ana-025/CidadeViva/wiki/
 
 E-mail de contato: cidadeviva.app@gmail.com
-
+<br><br>
+[🔝 Voltar ao topo](#indice)
