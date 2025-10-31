@@ -8,7 +8,8 @@
 2. [Qual problema o app aborda](#qual-problema-o-app-aborda)
 3. [Solução proposta](#solução-proposta)
 4. [Tecnologias utilizadas](#tecnologias-utilizadas)
-5. [Funcionamento do Aplicativo](funcionamento-do-aplicativo)
+5. [Funcionamento do Aplicativo](#funcionamento-do-aplicativo)
+6. [Diferenciais do Projeto](diferenciais-do-projeto)
 
 ***
 <br><br>
@@ -87,7 +88,20 @@ Cada ponto possui uma Tela de Detalhes com fotos, avaliações e rotas.
 O usuário pode avaliar, favoritar ou adicionar novos locais.
 
 A seção de Notícias mantém o visitante atualizado sobre eventos e novidades locais.
+<br><br>
+# Diferenciais do Projeto
 
+O grande diferencial do CidadeViva é unir informação turística, engajamento social e dados em tempo real em uma experiência integrada.
+
+🧭 Turismo comunitário: foco em pontos indicados pelos próprios moradores.
+
+📰 Conteúdo vivo: notícias e eventos locais dentro do app.
+
+🗺️ Visualização interativa: mapa dinâmico com categorias e filtros inteligentes.
+
+⭐ Sistema de reputação: locais ranqueados pela comunidade.
+
+⚡ Integração fluida: mapas, rotas, avaliações e favoritos em um único ambiente.
 
 
 
