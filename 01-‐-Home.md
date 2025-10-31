@@ -7,6 +7,7 @@
 1. [O que é o app](#o-que-é-o-app-cidade-viva)
 2. [Qual problema o app aborda](#qual-problema-o-app-aborda)
 3. [Solução proposta](#solução-proposta)
+4. [Técnologias atualizadas](#técnologias-atualizadas)
 
 
 ***
@@ -54,7 +55,21 @@ O CidadeViva propõe um ecossistema colaborativo de turismo local, no qual:
 - Notícias locais e eventos são integrados ao mesmo ambiente digital.
 
 Dessa forma, o app atua como um guia vivo e participativo da cidade, sempre atualizado pelos próprios usuários.
+<br><br>
 
+# Técnologias atualizadas
+
+- Frontend: Flutter (para app Android e iOS)
+
+- Backend: Django / REST Framework
+
+* Banco de Dados: PostgreSQL / Supabase
+
+- Mapas e Geolocalização: Google Maps API ou OpenStreetMap
+
+- Autenticação: Firebase Authentication
+
+- Controle de Versão: GitHub
 
 
 
