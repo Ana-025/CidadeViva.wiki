@@ -9,7 +9,7 @@
 3. [Solução proposta](#solução-proposta)
 4. [Tecnologias utilizadas](#tecnologias-utilizadas)
 5. [Funcionamento do Aplicativo](#funcionamento-do-aplicativo)
-6. [Diferenciais do Projeto](diferenciais-do-projeto)
+6. [Diferenciais do Projeto](#diferenciais-do-projeto)
 
 ***
 <br><br>
