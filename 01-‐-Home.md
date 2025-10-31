@@ -10,7 +10,7 @@
 4. [Tecnologias utilizadas](#tecnologias-utilizadas)
 5. [Funcionamento do Aplicativo](#funcionamento-do-aplicativo)
 6. [Diferenciais do Projeto](#diferenciais-do-projeto)
-7. [Instalação e Disponibilidade](instalação-e-disponibilidade)
+7. [Instalação e Disponibilidade](#instalação-e-disponibilidade)
 
 ***
 <br><br>
