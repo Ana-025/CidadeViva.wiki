@@ -7,7 +7,7 @@
 1. [O que é o app](#o-que-é-o-app-cidade-viva)
 2. [Qual problema o app aborda](#qual-problema-o-app-aborda)
 3. [Solução proposta](#solução-proposta)
-4. [Técnologias atualizadas](#técnologias-atualizadas)
+4. [Tecnologias utilizadas](#técnologias-utilizadas)
 
 
 ***
@@ -57,7 +57,7 @@ O CidadeViva propõe um ecossistema colaborativo de turismo local, no qual:
 Dessa forma, o app atua como um guia vivo e participativo da cidade, sempre atualizado pelos próprios usuários.
 <br><br>
 
-# Técnologias atualizadas
+# Tecnologias utilizadas
 
 - Frontend: Flutter (para app Android e iOS)
 
