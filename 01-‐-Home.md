@@ -31,13 +31,29 @@ O problema central: ausência de uma plataforma única que reúna, organize e ra
 
 Aplicativos existentes são, muitas vezes:
 
-* com limites de avaliações genéricas (sem contexto local)
+- com limites de avaliações genéricas (sem contexto local)
 
-* pouco interativos com o ambiente urbano
+- pouco interativos com o ambiente urbano
 
-* focados apenas em grandes cidades turísticas
+- focados apenas em grandes cidades turísticas
 
 Ou precisam de um sistema de engajamento comunitário para manter o conteúdo vivo e relevante.
+
+<br><br>
+
+# Solução proposta
+
+O CidadeViva propõe um ecossistema colaborativo de turismo local, no qual:
+
+- Usuários podem cadastrar e avaliar pontos de interesse.
+
+- O conteúdo é ranqueado pela própria comunidade.
+
+- A navegação é geográfica e interativa, com base em localização real.
+
+- Notícias locais e eventos são integrados ao mesmo ambiente digital.
+
+Dessa forma, o app atua como um guia vivo e participativo da cidade, sempre atualizado pelos próprios usuários.
 
 
 
