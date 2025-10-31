@@ -11,7 +11,8 @@
 5. [Funcionamento do Aplicativo](#funcionamento-do-aplicativo)
 6. [Diferenciais do Projeto](#diferenciais-do-projeto)
 7. [Instalação e Disponibilidade](#instalação-e-disponibilidade)
-
+8. [Créditos e Contato](#créditos-e-contato)
+<br>
 ***
 <br><br>
 # O que é o app cidade viva
@@ -128,5 +129,17 @@ Comece a explorar sua cidade!
 🔹 Em breve
 
 Disponível também na Google Play Store e Apple App Store (versão beta em aprovação).
+<br> <br>
 
+# Créditos e Contato
+
+Projeto: CidadeViva
+
+Equipe de Desenvolvimento: Ana Paula de Morais, João Vitor dos Santos Adam, Lucas Ott dos Santos e Renan Gustavo Chaves
+
+Orientador: Luiz Rodrigo Jardim Da Silva
+
+Repositório Oficial: https://github.com/Ana-025/CidadeViva/wiki/
+
+E-mail de contato: cidadeviva.app@gmail.com
 
