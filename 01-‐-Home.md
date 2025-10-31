@@ -8,7 +8,7 @@
 2. [Qual problema o app aborda](#qual-problema-o-app-aborda)
 3. [Solução proposta](#solução-proposta)
 4. [Tecnologias utilizadas](#tecnologias-utilizadas)
-
+5. [Funcionamento do Aplicativo](funcionamento-do-aplicativo)
 
 ***
 <br><br>
