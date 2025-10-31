@@ -7,7 +7,7 @@
 1. [O que é o app](#o-que-é-o-app-cidade-viva)
 2. [Qual problema o app aborda](#qual-problema-o-app-aborda)
 3. [Solução proposta](#solução-proposta)
-4. [Tecnologias utilizadas](#técnologias-utilizadas)
+4. [Tecnologias utilizadas](#tecnologias-utilizadas)
 
 
 ***
