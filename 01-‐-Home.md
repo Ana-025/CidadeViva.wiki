@@ -5,7 +5,7 @@
 ***
 
 1. [O que é o app](#o-que-é-o-app-cidade-viva)
-2. [Qual problema que o app aborda](#qual-o-problema-que-o-app-aborda)
+2. [Qual problema o app aborda](#qual-problema-o-app-aborda)
 
 
 ***
@@ -18,7 +18,7 @@ O objetivo é oferecer uma experiência completa de descoberta, navegação e in
 
 <br><br>
 
-# Qual problema que o app aborda
+# Qual problema o app aborda
 
 Atualmente, turistas e até mesmo moradores enfrentam dificuldades em encontrar informações confiáveis e atualizadas sobre os melhores locais para visitar em uma cidade.
 
