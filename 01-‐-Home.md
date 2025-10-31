@@ -6,13 +6,13 @@
 ## Indice
 
 1. [O que é o app](#o-que-é-o-app-cidade-viva)
-2. [Qual problema o app aborda](#qual-problema-o-app-aborda)
-3. [Solução proposta](#solução-proposta)
-4. [Tecnologias utilizadas](#tecnologias-utilizadas)
-5. [Funcionamento do Aplicativo](#funcionamento-do-aplicativo)
-6. [Diferenciais do Projeto](#diferenciais-do-projeto)
-7. [Instalação e Disponibilidade](#instalação-e-disponibilidade)
-8. [Créditos e Contato](#créditos-e-contato)
+1. [Qual problema o app aborda](#qual-problema-o-app-aborda)
+1. [Solução proposta](#solução-proposta)
+1. [Tecnologias utilizadas](#tecnologias-utilizadas)
+1. [Funcionamento do Aplicativo](#funcionamento-do-aplicativo)
+1. [Diferenciais do Projeto](#diferenciais-do-projeto)
+1. [Instalação e Disponibilidade](#instalação-e-disponibilidade)
+1. [Créditos e Contato](#créditos-e-contato)
 
 
 ***
