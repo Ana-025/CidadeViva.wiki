@@ -4,6 +4,7 @@
 
 ***
 
+
 1. [O que é o app](#o-que-é-o-app-cidade-viva)
 2. [Qual problema o app aborda](#qual-problema-o-app-aborda)
 3. [Solução proposta](#solução-proposta)
@@ -12,7 +13,8 @@
 6. [Diferenciais do Projeto](#diferenciais-do-projeto)
 7. [Instalação e Disponibilidade](#instalação-e-disponibilidade)
 8. [Créditos e Contato](#créditos-e-contato)
-<br>
+
+
 ***
 <br><br>
 # O que é o app cidade viva
