@@ -10,6 +10,7 @@
 4. [Tecnologias utilizadas](#tecnologias-utilizadas)
 5. [Funcionamento do Aplicativo](#funcionamento-do-aplicativo)
 6. [Diferenciais do Projeto](#diferenciais-do-projeto)
+7. [Instalação e Disponibilidade](instalação-e-disponibilidade)
 
 ***
 <br><br>
@@ -102,6 +103,30 @@ O grande diferencial do CidadeViva é unir informação turística, engajamento 
 ⭐ Sistema de reputação: locais ranqueados pela comunidade.
 
 ⚡ Integração fluida: mapas, rotas, avaliações e favoritos em um único ambiente.
+<br><br>
+# Instalação e Disponibilidade
 
+🔹 Requisitos
+
+Android 9.0 ou superior
+
+iOS 13 ou superior
+
+Conexão com internet (para mapas e atualizações em tempo real)
+
+🔹 Instalação
+
+Baixe o APK mais recente no repositório do projeto:
+👉 [GitHub Releases – CidadeViva](https://github.com/Ana-025/CidadeViva/wiki)
+
+Instale no seu dispositivo móvel.
+
+Crie uma conta ou entre com Google/Facebook.
+
+Comece a explorar sua cidade!
+
+🔹 Em breve
+
+Disponível também na Google Play Store e Apple App Store (versão beta em aprovação).
 
 
