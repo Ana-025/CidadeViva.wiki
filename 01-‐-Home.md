@@ -99,9 +99,6 @@ O usuário pode avaliar, favoritar ou adicionar novos locais.
 
 A seção de Notícias mantém o visitante atualizado sobre eventos e novidades locais.
 <br>
-## Tela de login:
-<img width="498" height="983" alt="Image" src="https://github.com/user-attachments/assets/c716d85f-6700-4d64-972c-65f5366098d2" />  <img width="498" height="994" alt="Image" src="https://github.com/user-attachments/assets/8d26a753-7c54-4441-8fa5-b512776e8525" /><br> A tela inicial ao abrir o aplicativo. Tela para entrar no aplicativo, também permite o acesso para a pagina para se registrar
-<br><br>
 
 [🔝 Voltar ao topo](#indice)
 
