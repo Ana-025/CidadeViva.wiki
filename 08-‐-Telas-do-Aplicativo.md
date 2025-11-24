@@ -14,7 +14,7 @@
 
 1. Tela de detalhes do ponto informações completas, fotos, avaliações, localização.
 
-1. Tela de pop-up de avaliações
+1. Tela de pop-up de avaliações.
 
 1. Tela de busca de pesquisa por nome, categoria ou localização.
 
