@@ -26,11 +26,7 @@
 
 1. Tela de perfil de dados pessoais, histórico de avaliações.
 
-1. **Telas Complementares**
 
-1. Tela de configurações preferências, notificações, privacidade.
 
-1. Tela de filtros refinamento de busca (preço, distância, avaliação).
 
-1. Tela de rotas integração com mapas para navegação.
 
