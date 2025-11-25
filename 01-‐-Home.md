@@ -143,9 +143,7 @@ Crie uma conta ou entre com Google/Facebook.
 
 Comece a explorar sua cidade!
 
-🔹 Em breve
 
-Disponível também na Google Play Store e Apple App Store (versão beta em aprovação).
 <br><br>
 [🔝 Voltar ao topo](#indice)
 
